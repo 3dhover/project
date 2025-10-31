@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" rel="stylesheet">
+
+    <title>Login/Signup</title>
+<!--
+I.S GROUP 4
+
+-->
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/font-awesome.css">
+
+    <link rel="stylesheet" href="assets/css/our-fitness-studio.css">
+
+    </head>
+    
+    <body>
+    
+    <!-- ***** Preloader Start ***** -->
+    <div id="js-preloader" class="js-preloader">
+      <div class="preloader-inner">
+        <span class="dot"></span>
+        <div class="dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Preloader End ***** -->
+  
+    
+    <!-- ***** Header Area Start ***** -->
+    
+   
+    <!-- ***** Header Area End ***** -->
+
+    <!-- ***** Main Banner Area Start ***** -->
+    <div class="main-banner" id="top">
+        <video autoplay muted loop id="bg-video">
+            <source src="assets/images/gym-video.mp4" type="video/mp4" />
+        </video>
+
+        <div class="video-overlay header-text">
+            <div class="caption">
+              <style>
+                * {
+                  box-sizing: border-box;
+                  font-family: 'Poppins', sans-serif;
+                }
+            
+                
+                
+            
+                .container {
+                  background-color: rgba(255, 255, 255, 0.95);
+                  border-radius: 15px;
+                  width: 380px;
+                  padding: 30px;
+                  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+                  text-align: center;
+                }
+            
+                h2 {
+                  color: #f77e33;
+                  margin-bottom: 25px;
+                }
+            
+                input {
+                  width: 100%;
+                  padding: 12px;
+                  margin: 10px 0;
+                  border: 1px solid #f77e33;
+                  border-radius: 8px;
+                  font-size: 14px;
+                }
+            
+                button {
+                  width: 100%;
+                  padding: 12px;
+                  background-color: #ff914d;
+                  color: white;
+                  border: none;
+                  border-radius: 8px;
+                  font-size: 16px;
+                  cursor: pointer;
+                  transition: background-color 0.3s;
+                }
+            
+                button:hover {
+                  background-color: #ff7b2e;
+                }
+            
+                .toggle {
+                  margin-top: 15px;
+                  font-size: 14px;
+                  color: #333;
+                }
+            
+                .toggle span {
+                  color: #ff914d;
+                  cursor: pointer;
+                  font-weight: 600;
+                }
+            
+                .hidden {
+                  display: none;
+                }
+              </style>
+            </head>
+            <body>
+              <div class="container">
+                <!-- Login Form -->
+                <div id="loginForm">
+                  <h3>Welcome Back</h3>
+                  <input type="email" placeholder="Email" required />
+                  <input type="password" placeholder="Password" required />
+                  <a href="homepage.html"> <button>Login</button></a>
+                  <div class="toggle">
+                    Don’t have an account? <span onclick="showSignup()">Sign Up</span>
+                  </div>
+                </div>
+            
+                <!-- Signup Form -->
+                <div id="signupForm" class="hidden">
+                  <h3>Create Account</h3>
+                  <input type="text" placeholder="Full Name" required />
+                  <input type="email" placeholder="Email" required />
+                  <input type="password" placeholder="Password" required />
+                  <a href="login.html"><button>Sign Up</button></a>
+                  
+                  <div class="toggle">
+                    Already have an account? <span onclick="showLogin()">Login</span>
+                  </div>
+                </div>
+              </div>
+            
+              <script>
+                function showSignup() {
+                  document.getElementById('loginForm').classList.add('hidden');
+                  document.getElementById('signupForm').classList.remove('hidden');
+                }
+            
+                function showLogin() {
+                  document.getElementById('signupForm').classList.add('hidden');
+                  document.getElementById('loginForm').classList.remove('hidden');
+                }
+              </script>
+            
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ***** Main Banner Area End ***** -->
+   
+  
+
+
+    <!-- 2025 Fitness TRaining Studio. All Rights Reserved.-->
+
+
+    </footer>
+
+    <!-- jQuery -->
+    <script src="assets/js/jquery-2.1.0.min.js"></script>
+
+    <!-- Bootstrap -->
+    <script src="assets/js/popper.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <!-- Plugins -->
+    <script src="assets/js/scrollreveal.min.js"></script>
+    <script src="assets/js/waypoints.min.js"></script>
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <script src="assets/js/imgfix.min.js"></script> 
+    <script src="assets/js/mixitup.js"></script> 
+    <script src="assets/js/accordions.js"></script>
+    
+    <!-- Global Init -->
+    <script src="assets/js/custom.js"></script>
+
+  </body>
+</html>
